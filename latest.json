@@ -1,9 +1,9 @@
 {
   "packageName": "com.casaolimar.tv",
-  "versionCode": 10,
-  "versionName": "2.7",
+  "versionCode": 11,
+  "versionName": "2.8",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/V2.7/Tudix-TV-2.2.apk",
-  "sha256": "61911d9aadf7802ca94a316476af61c4387a8907411cc98be61bbea973932b05",
-  "releaseNotes": "Atualizador remoto inicial: consulta o canal GitHub, baixa o APK e verifica o SHA-256 antes de abrir o instalador Android."
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v2.8/Tudix-TV-2.3.apk",
+  "sha256": "8745f4ce15b25034d7305a888f33ea00024cf01bd0c9dacee5ce91274c8d6589",
+  "releaseNotes": "Versão de teste do atualizador remoto: adiciona despertador com escolha de horário e toque, repetição diária e alarme em segundo plano."
 }
