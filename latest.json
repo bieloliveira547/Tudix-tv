@@ -3,7 +3,6 @@
   "versionCode": 10,
   "versionName": "2.7",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v2.7/Tudix-TV-2.7.apk",
-  "sha256": "61911d9aadf7802ca94a316476af61c4387a8907411cc98be61bbea973932b05",
+"apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/V2.7/Tudix-TV-2.2.apk",
   "releaseNotes": "Atualizador remoto inicial: consulta o canal GitHub, baixa o APK e verifica o SHA-256 antes de abrir o instalador Android."
 }
