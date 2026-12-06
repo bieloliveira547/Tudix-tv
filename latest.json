@@ -1,9 +1,9 @@
 {
   "packageName": "com.casaolimar.tv",
-  "versionCode": 15,
-  "versionName": "3.2",
+  "versionCode": 16,
+  "versionName": "3.3",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.2/Tudix-TV-3.2.apk",
-  "sha256": "fdeca0b88475247b19049ba556b67ccbb498b971f0ba62cc66dce754f2cf8ee2",
-  "releaseNotes": "Novo splash com vídeo oficial da logo Tudix TV em tela cheia, sem deformar a imagem; o vídeo aguarda a abertura do launcher, repete se necessário e usa a logo animada como fallback. Mantém launcher, alarme e OTA existentes."
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.3/Tudix-TV-3.3.apk",
+  "sha256": "08cc2c041d49150653c486b0d959f0cd617a149890565fabf1d0ce1b7f186f11",
+  "releaseNotes": "Corrige o vídeo de abertura em retrato e paisagem; adiciona tendências semanais reais de filmes e séries pelo TMDb, com chave API v3 configurada localmente pelo usuário."
 }
