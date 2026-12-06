@@ -1,9 +1,9 @@
 {
   "packageName": "com.casaolimar.tv",
-  "versionCode": 19,
-  "versionName": "3.4.0",
+  "versionCode": 20,
+  "versionName": "3.5.0",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.4.0/Tudix-TV-3.4.0.apk",
-  "sha256": "3a5d2e76ba1b9fd74be1dec5bab39f3d2e6f506b412c073591f38f10d5c53286",
-  "releaseNotes": "Adiciona calendário local com criação, edição e exclusão de eventos; layout responsivo para retrato/paisagem no celular e paisagem em TVs; verificação OTA manual em Configurações > Sobre. Mantém configurações, biblioteca e funções do launcher."
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.5.0/Tudix-TV-3.5.0.apk",
+  "sha256": "5a952b9af00dab069fcf0b343210fde0e4a1fc200be7625822e6a802df4b4371",
+  "releaseNotes": "Corrige a responsividade do launcher em celulares retrato/paisagem, tablets e TVs/TV Boxes; mantém as funções existentes. O widget Tocando Agora consulta sessões reais de mídia Android, mostra título, artista/fonte e capa fornecidos pelo player, e oferece controles quando suportados. Exige autorização de acesso às sessões de mídia nas configurações do Android; não salva nem encaminha notificações."
 }
