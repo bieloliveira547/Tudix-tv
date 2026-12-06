@@ -1,9 +1,9 @@
 {
   "packageName": "com.casaolimar.tv",
-  "versionCode": 17,
-  "versionName": "3.3.1",
+  "versionCode": 18,
+  "versionName": "3.3.2",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.3.1/Tudix-TV-3.3.1.apk",
-  "sha256": "39a5b12851f30c03d7cc9314c777a8b5208bbc61fd64f84e81506cd2ced6282e",
-  "releaseNotes": "Corrige o fechamento do app ao retomar: a lista de toques fechava um cursor gerenciado pela Activity e causava StaleDataException. Mantém as funções da versão 3.3."
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.3.2/Tudix-TV-3.3.2.apk",
+  "sha256": "5faa362002bc98747697a4bea49aa6f905d28294c96f4e57228848a1b8561f91",
+  "releaseNotes": "Corrige o crash de inicialização do splash no Android 16: TextureView não recebe mais setBackgroundColor. Mantém a correção StaleDataException da versão 3.3.1."
 }
