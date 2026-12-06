@@ -1,9 +1,9 @@
 {
   "packageName": "com.casaolimar.tv",
-  "versionCode": 14,
-  "versionName": "3.1",
+  "versionCode": 15,
+  "versionName": "3.2",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.1/Tudix-TV-3.1.apk",
-  "sha256": "5a5498ee05bc0ac9d82221bc92776f32773ce3b81efaa67124243a9c12bb3a5a",
-  "releaseNotes": "Despertador com tela de controle ao tocar, parar e soneca configurável de 5 a 30 minutos; mantém separado o alarme diário. Inclui opções para ocultar seções da página inicial e widgets. Mantém a assinatura compatível com a versão 3.0."
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.2/Tudix-TV-3.2.apk",
+  "sha256": "fdeca0b88475247b19049ba556b67ccbb498b971f0ba62cc66dce754f2cf8ee2",
+  "releaseNotes": "Novo splash com vídeo oficial da logo Tudix TV em tela cheia, sem deformar a imagem; o vídeo aguarda a abertura do launcher, repete se necessário e usa a logo animada como fallback. Mantém launcher, alarme e OTA existentes."
 }
