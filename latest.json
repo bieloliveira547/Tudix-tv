@@ -1,9 +1,9 @@
 {
   "packageName": "com.casaolimar.tv",
-  "versionCode": 16,
-  "versionName": "3.3",
+  "versionCode": 17,
+  "versionName": "3.3.1",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.3/Tudix-TV-3.3.apk",
-  "sha256": "08cc2c041d49150653c486b0d959f0cd617a149890565fabf1d0ce1b7f186f11",
-  "releaseNotes": "Corrige o vídeo de abertura em retrato e paisagem; adiciona tendências semanais reais de filmes e séries pelo TMDb, com chave API v3 configurada localmente pelo usuário."
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.3.1/Tudix-TV-3.3.1.apk",
+  "sha256": "39a5b12851f30c03d7cc9314c777a8b5208bbc61fd64f84e81506cd2ced6282e",
+  "releaseNotes": "Corrige o fechamento do app ao retomar: a lista de toques fechava um cursor gerenciado pela Activity e causava StaleDataException. Mantém as funções da versão 3.3."
 }
