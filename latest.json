@@ -1,9 +1,9 @@
 {
   "packageName": "com.casaolimar.tv",
-  "versionCode": 18,
-  "versionName": "3.3.2",
+  "versionCode": 19,
+  "versionName": "3.4.0",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.3.2/Tudix-TV-3.3.2.apk",
-  "sha256": "5faa362002bc98747697a4bea49aa6f905d28294c96f4e57228848a1b8561f91",
-  "releaseNotes": "Corrige o crash de inicialização do splash no Android 16: TextureView não recebe mais setBackgroundColor. Mantém a correção StaleDataException da versão 3.3.1."
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.4.0/Tudix-TV-3.4.0.apk",
+  "sha256": "3a5d2e76ba1b9fd74be1dec5bab39f3d2e6f506b412c073591f38f10d5c53286",
+  "releaseNotes": "Adiciona calendário local com criação, edição e exclusão de eventos; layout responsivo para retrato/paisagem no celular e paisagem em TVs; verificação OTA manual em Configurações > Sobre. Mantém configurações, biblioteca e funções do launcher."
 }
