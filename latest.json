@@ -1,9 +1,9 @@
 {
   "packageName": "com.casaolimar.tv",
-  "versionCode": 11,
-  "versionName": "2.8",
+  "versionCode": 13,
+  "versionName": "3.0",
   "minSdk": 23,
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v2.8/Tudix-TV-2.3.apk",
-  "sha256": "8745f4ce15b25034d7305a888f33ea00024cf01bd0c9dacee5ce91274c8d6589",
-  "releaseNotes": "Versão de teste do atualizador remoto: adiciona despertador com escolha de horário e toque, repetição diária e alarme em segundo plano."
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.0/Tudix-TV-3.0.apk",
+  "sha256": "dd51a53589a588ecc843b79d7f50ceeab695a39ead6a55da494b0ebec21e3bcf",
+  "releaseNotes": "Adiciona fundos locais para os nove temas e prévias no seletor; permite exibir/ocultar e reordenar cinco widgets, com preferências salvas no aparelho. Mantém fotos pessoais como prioridade no destaque."
 }
