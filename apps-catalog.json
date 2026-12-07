@@ -1,5 +1,69 @@
 {
+  
   "catalogVersion": 2,
-  "updatedAt": "2026-12-07T06:44:00Z",
-  "apps": []
+  
+  "updatedAt": "2026-12-07T07:03:46Z",
+  
+  "apps": [
+    
+    {
+      
+      "id": "whatsapp",
+      
+      "name": "WhatsApp",
+      
+      "logoUrl": "https://cdn.simpleicons.org/whatsapp/25D366",
+      
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.whatsapp",
+      
+      "category": "Mensagens",
+      
+      "description": "Página do WhatsApp oficial na Google Play.",
+      
+      "packageName": "com.whatsapp"
+      
+    },
+    
+    {
+      
+      "id": "instagram",
+      
+      "name": "Instagram",
+      
+      "logoUrl": "https://cdn.simpleicons.org/instagram/E4405F",
+      
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.instagram.android",
+      
+      "category": "Redes sociais",
+      
+      "description": "Página do Instagram oficial na Google Play.",
+      
+      "packageName": "com.instagram.android"
+      
+    }
+    
+  ]
+  
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
