@@ -1,0 +1,9 @@
+{
+  "packageName": "com.casaolimar.tv",
+  "versionCode": 23,
+  "versionName": "3.7.0",
+  "minSdk": 23,
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.7.0/Tudix-TV-3.7.0.apk",
+  "sha256": "8ee7ef1fbb5de707c7ab76ebfe3b158414a3a1f25617ac0498c21bbbe2aaa43f",
+  "releaseNotes": "Adiciona catálogo remoto editável de sugestões de apps com abertura de links públicos; inclui aba TV com a playlist iptv-org, busca, filtro de grupos, paginação e player Media3 para streams HLS/DASH compatíveis; melhora a navegação Voltar pelo controle remoto. Streams de terceiros podem estar indisponíveis ou bloqueados."
+}
