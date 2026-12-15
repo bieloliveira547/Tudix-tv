@@ -2,19 +2,21 @@
   
   "packageName": "com.casaolimar.tv",
   
-  "versionCode": 28,
+  "versionCode": 30,
   
-  "versionName": "3.8.3",
+  "versionName": "3.8.5",
   
   "minSdk": 23,
   
-  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.8.3/Tudix-TV-3.8.3.apk",
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.8.5/Tudix-TV-3.8.5.apk",
   
-  "sha256": "de010588f725b9e55ddd36b331ae2463f484da76f059f086db3f6702f0cc116f",
+  "sha256": "7e9dd86813eaf2f9eeefcbda767f17d9443ace1236f17a843efb883537b50ba8",
   
-  "releaseNotes": "Adiciona o Assistente Tudix com comandos por texto ou fala para ajustar o volume, abrir aplicativos instalados e navegar pelas páginas do launcher. Parser local, sem IA remota ou chave API. Requer autorização do Android para instalação de fontes externas."
+  "releaseNotes": "Inclui pareamento do controle remoto por QR na rede local com token salvo e tentativa de reconexão. O Assistente cria alarmes por linguagem natural, com horários relativos, datas, dias da semana e cancelamento. Corrige a interpretação de minutos por extenso."
   
 }
+
+
 
 
 
