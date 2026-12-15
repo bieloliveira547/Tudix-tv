@@ -1,0 +1,24 @@
+{
+  
+  "packageName": "com.casaolimar.tv",
+  
+  "versionCode": 28,
+  
+  "versionName": "3.8.3",
+  
+  "minSdk": 23,
+  
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.8.3/Tudix-TV-3.8.3.apk",
+  
+  "sha256": "de010588f725b9e55ddd36b331ae2463f484da76f059f086db3f6702f0cc116f",
+  
+  "releaseNotes": "Adiciona o Assistente Tudix com comandos por texto ou fala para ajustar o volume, abrir aplicativos instalados e navegar pelas páginas do launcher. Parser local, sem IA remota ou chave API. Requer autorização do Android para instalação de fontes externas."
+  
+}
+
+
+
+
+
+
+
