@@ -1,0 +1,26 @@
+{
+  
+  "packageName": "com.casaolimar.tv",
+  
+  "versionCode": 30,
+  
+  "versionName": "3.8.5",
+  
+  "minSdk": 23,
+  
+  "apkUrl": "https://github.com/bieloliveira547/Tudix-tv/releases/download/v3.8.5/Tudix-TV-3.8.5.apk",
+  
+  "sha256": "7e9dd86813eaf2f9eeefcbda767f17d9443ace1236f17a843efb883537b50ba8",
+  
+  "releaseNotes": "Inclui pareamento do controle remoto por QR na rede local com token salvo e tentativa de reconexão. O Assistente cria alarmes por linguagem natural, com horários relativos, datas, dias da semana e cancelamento. Corrige a interpretação de minutos por extenso."
+  
+}
+
+
+
+
+
+
+
+
+
